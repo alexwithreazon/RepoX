@@ -1,0 +1,46 @@
+{
+  "name": "RepoX",
+  "identifier": "com.alexwithreazon.repox",
+  "sourceURL": "https://alexwithreazon.github.io/RepoX/altstore.json",
+  "iconURL": "https://alexwithreazon.github.io/RepoX/repo-icon.png",
+  "apps": [
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "com.frs0n.GestaltEdit",
+      "developerName": "frs0n",
+      "subtitle": "iOS MobileGestalt editor",
+      "localizedDescription": "Configure Siri AI, Dynamic Island, display, iPad features and more. Use at your own risk. We are not responsible if anything happens to your device.",
+      "iconURL": "https://alexwithreazon.github.io/RepoX/repo-icon.png",
+      "tintColor": "#1E88E5",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "localizedDescription": "Initial release.",
+          "downloadURL": "https://github.com/alexwithreazon/RepoX/releases/download/v1.0.0/GestaltEdit.ipa",
+          "size": 10485760
+        }
+      ]
+    },
+    {
+      "name": "App Zwei",
+      "bundleIdentifier": "com.beispiel.app2",
+      "developerName": "Entwickler Zwei",
+      "subtitle": "Zweite App im Repo",
+      "localizedDescription": "Beschreibung der zweiten App. Use at your own risk.",
+      "iconURL": "https://alexwithreazon.github.io/RepoX/repo-icon.png",
+      "tintColor": "#E53935",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "localizedDescription": "Erste Version.",
+          "downloadURL": "https://github.com/alexwithreazon/RepoX/releases/download/v1.0.0/AppZwei.ipa",
+          "size": 10485760
+        }
+      ]
+    }
+  ]
+}
